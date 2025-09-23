@@ -1,8 +1,7 @@
 # api2h2 (API → H2 DB Ingestor)
 
-A module that fetches data from APIs and stores/upserts it into an H2 database.  
+A Kotlin-based module that fetches data from APIs and stores/upserts it into an H2 database.  
 External configuration (`config.yaml`) allows flexible setup of API URLs, table names, and database connection details.
-
 ---
 
 ## ✨ Features
@@ -91,10 +90,11 @@ Used for both table creation and binding values in PreparedStatements
 ```
 
 ## HOW TO RUN
-```shell
-mvn clean package
+use start.sh
 
-java -jar target/api2h2-jar-with-dependencies.jar ./config.yaml
+you can customize it
+```shell
+./start.sh
 ```
 
 ## TODO
